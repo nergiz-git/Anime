@@ -1,0 +1,72 @@
+.container {
+  max-width: 1140px;
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box {
+  margin-top: 100px;
+  width: 200px;
+  height: 300px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.box:hover {
+  background: linear-gradient(to bottom, #96ff0d, #000);
+}
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  position: absolute;
+}
+
+.img-1 {
+  z-index: 2;
+  transition: transform 0.7s ease;
+}
+
+.img-2 {
+  z-index: 1;
+  transform: translateY(300px);
+  transition: transform 0.7s ease;
+}
+
+.box:hover .img-1 {
+  transform: translateY(-100px) scale(0);
+}
+
+.box:hover .img-2 {
+  transform: translateY(0);
+  opacity: 1;  
+}
+
+.boxanim,
+.boxanim2 {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  top: 0;
+  left: -4px;
+  animation-duration: 4s;
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+  z-index: 5;
+}
+
+.boxanim {
+  background-color: #96ff0d;
+  animation-name: boxanim;
+}
+
+.boxanim2 {
+  background-color: #ff0707;
+  animation-name: boxanim2;
+  animation-delay: 0.5s;
+}

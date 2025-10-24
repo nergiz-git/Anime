@@ -14,37 +14,35 @@
   cursor: pointer;
   position: relative;
   overflow: hidden;
+  background: #96ff0d;
+  border-radius: 20px;
+  transition: background 1.4s;
 }
-.box:hover {
-  background: linear-gradient(to bottom, #96ff0d, #000);
+.box:hover{
+  background-color: black;
 }
+
 .img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   border-radius: 20px;
-  border: 1px solid #ddd;
-  position: absolute;
 }
 
 .img-1 {
-  z-index: 2;
-  transition: transform 0.7s ease;
+  transition: transform 0.8s ease;
 }
 
 .img-2 {
-  z-index: 1;
-  transform: translateY(300px);
-  transition: transform 0.7s ease;
+  transition: transform 0.8s ease;
 }
 
 .box:hover .img-1 {
-  transform: translateY(-100px) scale(0);
+  transform: translateY(-120px) scale(.5);
 }
 
 .box:hover .img-2 {
-  transform: translateY(0);
-  opacity: 1;  
+  transform: translateY(-305px);
 }
 
 .boxanim,
